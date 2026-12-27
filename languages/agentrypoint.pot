@@ -1,0 +1,1848 @@
+# Copyright (C) 2026 AgentryPoint
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-25T14:37:42+00:00\n"
+"Project-Id-Version: AgentryPoint 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/agentrypoint\n"
+"X-Domain: agentrypoint\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: agentrypoint.php:3
+#: agentrypoint.php:9
+#: includes/class-agentrypoint-admin.php:69
+#: includes/class-agentrypoint-admin.php:70
+#: includes/class-agentrypoint-admin.php:532
+msgid "AgentryPoint"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: agentrypoint.php:4
+msgid "https://agentrypoint.com/woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: agentrypoint.php:5
+msgid "AI agent readiness for WooCommerce: checks what AI shopping agents need from this store, tests it from outside for free, and runs agent tests with a free AgentryPoint account."
+msgstr ""
+
+#. Author URI of the plugin
+#: agentrypoint.php:10
+msgid "https://agentrypoint.com/"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:86
+#: includes/class-agentrypoint-admin.php:568
+#: includes/class-agentrypoint-admin.php:590
+#: includes/class-agentrypoint-widget.php:62
+msgid "Check this store"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:114
+msgid "Reading the progress every 5 seconds."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:115
+msgid "Reading the progress…"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:116
+msgid "Paused while this tab is hidden."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:117
+msgid "Stopped reading after 15 minutes. Press “Read progress now” to look again."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:118
+msgid "The progress could not be read. Press “Read progress now” to try again."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:119
+msgid "It has finished."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:120
+msgid "Copied."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:121
+msgid "Not copied. The line is selected: copy it with the keyboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:186
+#: includes/class-agentrypoint-admin.php:404
+#: includes/class-agentrypoint-outside.php:603
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: %s: a count, such as "6 of 8 checks passed".
+#: includes/class-agentrypoint-admin.php:223
+#, php-format
+msgid "The store was checked: %s."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:241
+msgid "That is not a verification token. It is 32 characters long, of the digits 0 to 9 and the letters a to f; copy it from the site’s page in the dashboard. Nothing was saved."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:244
+msgid "The verification tag is now in the head of the home page. Press “Check now” on the site’s page in the dashboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:255
+msgid "The verification tag was removed from the home page."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:267
+msgid "The service did not list your journeys, so give the journey by its id in step 4. The key is checked when you run a check."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:271
+msgid "The account has no journey yet. Create one in the dashboard, then press “Refresh the list”."
+msgstr ""
+
+#. translators: %d: how many journeys.
+#: includes/class-agentrypoint-admin.php:275
+#, php-format
+msgid "%d journey was read from the account."
+msgid_plural "%d journeys were read from the account."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-admin.php:287
+msgid "That does not look like an API key: one starts with ap_live_ and has 43 more characters. Nothing was saved and nothing was sent."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:294
+msgid "The key was not saved."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:298
+msgid "The key was saved, but your journeys could not be read."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:302
+msgid "The key was saved."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:312
+msgid "The key was removed from this site. It still works elsewhere until you revoke it in the dashboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:323
+#: includes/class-agentrypoint-tests.php:336
+#: includes/class-agentrypoint-tests.php:383
+msgid "Save an API key first."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:343
+msgid "That is not a journey’s id. It is written like 123e4567-e89b-12d3-a456-426614174000; copy it from the end of the journey’s address in the dashboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:345
+msgid "That journey is not in the list read from the account. Press “Refresh the list” and choose again."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:348
+msgid "The journey was saved."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:363
+msgid "The check was started. Its progress is shown below."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:387
+msgid "Save an API key and choose a journey first: a check after updates runs that journey."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:394
+msgid "A check will run after plugin, theme and WordPress updates."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:394
+msgid "No check will run after updates."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:409
+#: includes/class-agentrypoint-tests.php:379
+msgid "That check is not one of the last five started from this site."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:472
+#: includes/class-agentrypoint-outside.php:853
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:505
+#: includes/class-agentrypoint-admin.php:924
+msgid "Go to step 2, verification."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:526
+#: includes/class-agentrypoint-widget.php:47
+msgid "Readiness"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:527
+msgid "From outside"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:528
+#: includes/class-agentrypoint-admin.php:787
+msgid "Agent tests"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:533
+msgid "Find out whether AI shopping agents can find a product on this store, read its price, add it to the basket and reach the checkout."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:535
+msgid "AgentryPoint sections"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:569
+msgid "Reads the store’s robots.txt, one product page and a few settings, on this server. It needs no account and sends nothing to any outside service."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:574
+msgid "Not checked yet"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:575
+msgid "The result is kept and shown here until the store is checked again."
+msgstr ""
+
+#. translators: %s: a date and a time.
+#: includes/class-agentrypoint-admin.php:582
+#, php-format
+msgid "Checked on %s. Findings marked “For information” are not counted."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:590
+msgid "Check this store again"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:594
+msgid "What this check cannot see."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:594
+msgid "Its requests come from the store’s own server, so a firewall or bot protection in front of the store is not seen by it. Two free checks look from outside, as an AI agent does:"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:596
+msgid "How the store answers a request in an AI agent’s name"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:597
+msgid "An AI agent tries to shop the store"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:599
+msgid "Both are free and need no account. They are on the “From outside” tab."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:623
+#: includes/class-agentrypoint-readiness.php:874
+msgid "Found"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:625
+msgid "To change"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:688
+msgid "Home page"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:689
+msgid "Product page"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:690
+msgid "Basket"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:691
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:694
+msgid "Lets it in"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:695
+msgid "Asks it to stay out"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:696
+msgid "No rule for it"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:700
+msgid "Agent by agent"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:701
+msgid "For each name, what robots.txt says about the path of each page. A crawler follows the group that names it, or else the group for every crawler; the longest matching rule decides."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:705
+msgid "Agent"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:725
+msgid "Not looked at"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:735
+msgid "The product page, the basket and the checkout were not looked at: WooCommerce is not active."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:788
+msgid "An AI agent tries a journey on this store from outside, as a shopper’s assistant would, and you see how many of its runs passed and why the others failed. It needs a free AgentryPoint account. Nothing is sent anywhere until you save a key and press a button."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:797
+msgid "Create an account"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:798
+msgid "Done"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:798
+#: includes/class-agentrypoint-admin.php:826
+#: includes/class-agentrypoint-admin.php:856
+#: includes/class-agentrypoint-admin.php:894
+#: includes/class-agentrypoint-admin.php:964
+msgid "To do"
+msgstr ""
+
+#. translators: %s: this site's host name, such as shop.example.
+#: includes/class-agentrypoint-admin.php:804
+#, php-format
+msgid "A free account holds the store’s journeys and their results. Add this store to it under exactly this host: %s"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:809
+msgid "Verification follows redirects only on the very same host, so example.com and www.example.com are two different sites."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:811
+msgid "The service reaches a store over the internet. A site at this address cannot be reached that way, so it cannot be verified or tested."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:814
+msgid "Open the sign-up page"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:814
+msgid "Create a free account"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:820
+msgid "Verify that the store is yours"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:824
+msgid "Tag added"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:830
+msgid "The site’s page in the dashboard shows a verification token. Paste it here and this plugin puts the tag in the head of the home page. The token is not a secret."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:832
+msgid "The home page now carries:"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:833
+msgid "Now press “Check now” on the site’s page in the dashboard. If a page cache serves the home page, clear it first."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:835
+msgid "Remove the tag"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:839
+msgid "Verification token"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:841
+msgid "Add the tag"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:842
+msgid "32 characters, of the digits 0 to 9 and the letters a to f. You can also paste the whole tag."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:846
+msgid "When your journeys were last read, the account listed a site at this host as verified."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:849
+msgid "This WordPress is in a folder of its host, so its home page is not the host’s first page, which is where the tag is looked for. Use the DNS record the dashboard offers."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:855
+msgid "Add an API key"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:856
+msgid "Key saved"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:859
+msgid "This site holds a key that starts:"
+msgstr ""
+
+#. translators: %s: the host name of the AgentryPoint service.
+#: includes/class-agentrypoint-admin.php:864
+#, php-format
+msgid "It is stored in this site’s database, is never shown again and is sent only to %s."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:870
+msgid "Remove"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:870
+msgid "the API key from this site"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:873
+msgid "In the dashboard, open API and create an API key. It is shown once: copy it and paste it here. Only an owner or admin of the workspace can make one."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:875
+msgid "API key"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:877
+msgid "Save the key and read my journeys"
+msgstr ""
+
+#. translators: %s: the host name of the AgentryPoint service.
+#: includes/class-agentrypoint-admin.php:882
+#, php-format
+msgid "Pressing the button sends the key to %s once, to read the list of your journeys. Nothing about this store’s visitors or customers is sent."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:893
+msgid "Choose a journey"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:894
+msgid "Chosen"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:896
+msgid "A journey is what the agent is asked to do on the store, such as finding a product and reaching the checkout. You write it in the dashboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:898
+msgid "Save an API key first: the journeys are read from the account with it."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:901
+msgid "Journey"
+msgstr ""
+
+#. translators: 1: a journey's name. 2: the host of the site it runs on.
+#: includes/class-agentrypoint-admin.php:908
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: a journey's name and its site, such as "Buy a mug (shop.example)".
+#: includes/class-agentrypoint-admin.php:914
+#, php-format
+msgid "%s, not verified"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:921
+#: includes/class-agentrypoint-admin.php:934
+msgid "Save the journey"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:924
+msgid "The chosen journey’s site is not verified, so a check of it cannot be started from here."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:927
+msgid "The account has no journey yet. Create one in the dashboard, then refresh the list."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:930
+msgid "The service did not list your journeys, so give the journey by its id: the last part of the journey’s address in the dashboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:930
+msgid "Your journeys have not been read from the account. Read them, or give the journey by its id: the last part of the journey’s address in the dashboard."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:932
+msgid "Journey id"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:939
+msgid "Read my journeys"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:939
+msgid "Refresh the list"
+msgstr ""
+
+#. translators: %s: a date and a time.
+#: includes/class-agentrypoint-admin.php:945
+#, php-format
+msgid "Last read on %s."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:957
+#: includes/class-agentrypoint-admin.php:970
+msgid "Run a check"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:960
+msgid "Run"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:962
+msgid "Ready"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:968
+msgid "A check runs the chosen journey several times for each agent, and takes a few minutes. Each check uses runs from the month’s allowance."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:972
+msgid "Save a key and choose a journey first."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:990
+msgid "Latest check"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:991
+msgid "How many runs passed for each agent, and why the others failed. There is no score."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:999
+#: includes/class-agentrypoint-outside.php:698
+msgid "Read progress now"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1008
+msgid "Earlier checks"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1009
+msgid "The last five checks started from this site are kept here, as they stood when last read."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1018
+#: includes/class-agentrypoint-admin.php:1354
+msgid "Open the full result"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1030
+msgid "After updates"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1031
+msgid "An update to a plugin, a theme or WordPress can change what an agent meets on the store. This is off unless you switch it on."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1036
+msgid "Run a check after plugin, theme or WordPress updates"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1038
+msgid "The check starts two minutes after an update finishes, at most once an hour, and runs the chosen journey. Each check uses the month’s runs."
+msgstr ""
+
+#. translators: %s: a date and a time.
+#: includes/class-agentrypoint-admin.php:1045
+#, php-format
+msgid "The last check after an update was started on %s."
+msgstr ""
+
+#. translators: 1: a date and a time. 2: the reason the service gave.
+#: includes/class-agentrypoint-admin.php:1051
+#, php-format
+msgid "The last check after an update, on %1$s, could not be started: %2$s"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1059
+msgid "Save"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1081
+msgid "Re-tests started"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1082
+msgid "Passed every run"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1083
+msgid "Found a failure"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1084
+msgid "No full result"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1085
+msgid "Result not read"
+msgstr ""
+
+#. translators: %s: a month and its year, such as "December 2026". The month has not ended.
+#: includes/class-agentrypoint-admin.php:1091
+#, php-format
+msgid "%s, so far"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1095
+msgid "Re-tests after updates, month by month"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1096
+msgid "A re-test is one check that this plugin started after an update. It is not one update: at most one re-test starts in an hour, so several updates can share one, and WordPress counts a new install and a translation update as an update too. Checks you start yourself are not counted, and nor is anything from before version 1.1.0 of this plugin."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1097
+msgid "A result is counted as this site last read it. It reads the latest check while this tab is open and that check is going, or when you press “Read progress now”, so open this tab after an update to have the result of the re-test counted. A re-test it did not read to its end is under “Result not read”. One that ended with no failed run, but without a verdict on every run, is under “No full result”."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1099
+msgid "The check after updates is switched off, so no re-test is being started or counted. To switch it on, tick “Run a check after plugin, theme or WordPress updates” above and press “Save”."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1101
+msgid "No re-test has been counted yet. The first is counted when a check starts after the next update."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1108
+msgid "Month"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1129
+msgid "A line for a monthly report"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1130
+msgid "One line for the month that has just ended and one for this month, to copy into the report you send. Each says how often the store was re-tested and what those re-tests found when they ran, and nothing more."
+msgstr ""
+
+#. translators: %s: a month and its year, such as "November 2026". A screen reader reads it after the word "Copy".
+#: includes/class-agentrypoint-admin.php:1140
+#, php-format
+msgid "the line for %s"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1146
+msgid "Copy"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1163
+msgid "Blocked by bot protection"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1164
+msgid "Cookie or consent banner covers the page"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1165
+msgid "Element not found or not labelled"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1166
+msgid "Form validation rejects the input"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1167
+msgid "Login wall before checkout"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1168
+msgid "Step limit or timeout reached"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1169
+msgid "Agent refused the task"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1170
+msgid "Page content diverted the agent"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1171
+msgid "Cause not determined"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1189
+msgid "No run has finished yet"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1189
+msgid "No run finished with a verdict"
+msgstr ""
+
+#. translators: 1: how many runs passed. 2: how many runs have finished with a verdict.
+#: includes/class-agentrypoint-admin.php:1193
+#, php-format
+msgid "%1$d of %2$d run passed so far"
+msgid_plural "%1$d of %2$d runs passed so far"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: how many runs passed. 2: how many runs finished with a verdict.
+#: includes/class-agentrypoint-admin.php:1196
+#, php-format
+msgid "%1$d of %2$d run passed"
+msgid_plural "%1$d of %2$d runs passed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many runs ended without a verdict.
+#: includes/class-agentrypoint-admin.php:1211
+#, php-format
+msgid "%d run did not complete"
+msgid_plural "%d runs did not complete"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-admin.php:1224
+msgid "Queued"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1225
+#: includes/class-agentrypoint-outside.php:797
+msgid "Running"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1226
+msgid "Completed"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1227
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1241
+#: includes/class-agentrypoint-admin.php:1267
+msgid "A journey"
+msgstr ""
+
+#. translators: 1: a journey's name. 2: a status, such as "Completed". 3: counts, such as "3 of 5 runs passed, 1 run did not complete".
+#: includes/class-agentrypoint-admin.php:1249
+#, php-format
+msgid "%1$s. %2$s: %3$s."
+msgstr ""
+
+#. translators: %s: a date and a time.
+#: includes/class-agentrypoint-admin.php:1284
+#: includes/class-agentrypoint-outside.php:850
+#: includes/class-agentrypoint-widget.php:74
+#, php-format
+msgid "Started on %s."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1288
+msgid "Started after an update."
+msgstr ""
+
+#. translators: 1: how many runs have ended. 2: how many runs the check has.
+#: includes/class-agentrypoint-admin.php:1294
+#, php-format
+msgid "%1$d of %2$d runs have ended."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1307
+msgid "A run that did not complete ended without a verdict, and is not counted as passed or failed."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1311
+msgid "By agent"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1316
+msgid "An agent"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1336
+msgid "Runs that failed"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1355
+msgid "It opens in the dashboard, and needs you to be signed in as a member of the workspace."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1373
+msgid "Plans and prices"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1374
+msgid "Start free, and choose a paid plan in the dashboard when you need one."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1377
+msgid "The check was not started, for the reason given above."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1380
+msgid "Free"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1380
+msgid "5 runs a month"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1381
+msgid "Pro"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1381
+msgid "750 runs a month"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1382
+msgid "Agency"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1382
+msgid "6,000 runs a month"
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1384
+msgid "By default a journey runs five times for each agent, and the result is how many of those runs passed."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1384
+msgid "Choose a paid plan in the dashboard after you sign up, in Settings, under Plan and usage. You pay by card through Stripe, and you can cancel at any time."
+msgstr ""
+
+#: includes/class-agentrypoint-admin.php:1385
+msgid "See plans"
+msgstr ""
+
+#. translators: %s: a month and its year, such as "December 2026".
+#: includes/class-agentrypoint-auto-log.php:338
+#, php-format
+msgid "So far in %s no re-test of the store with an AI shopping agent has been started after updates."
+msgstr ""
+
+#. translators: %s: a month and its year, such as "November 2026".
+#: includes/class-agentrypoint-auto-log.php:341
+#, php-format
+msgid "In %s no re-test of the store with an AI shopping agent was started after updates."
+msgstr ""
+
+#. translators: 1: a month and its year, such as "December 2026". 2: how many times.
+#: includes/class-agentrypoint-auto-log.php:346
+#, php-format
+msgid "So far in %1$s the store has been re-tested with an AI shopping agent after updates %2$d time."
+msgid_plural "So far in %1$s the store has been re-tested with an AI shopping agent after updates %2$d times."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: a month and its year, such as "November 2026". 2: how many times.
+#: includes/class-agentrypoint-auto-log.php:349
+#, php-format
+msgid "In %1$s the store was re-tested with an AI shopping agent after updates %2$d time."
+msgid_plural "In %1$s the store was re-tested with an AI shopping agent after updates %2$d times."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many re-tests.
+#: includes/class-agentrypoint-auto-log.php:355
+#, php-format
+msgid "%d re-test passed every run."
+msgid_plural "%d re-tests passed every run."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many re-tests.
+#: includes/class-agentrypoint-auto-log.php:360
+#, php-format
+msgid "%d re-test found a failure."
+msgid_plural "%d re-tests found a failure."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many re-tests.
+#: includes/class-agentrypoint-auto-log.php:365
+#, php-format
+msgid "%d re-test ended without a full result."
+msgid_plural "%d re-tests ended without a full result."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many re-tests.
+#: includes/class-agentrypoint-auto-log.php:370
+#, php-format
+msgid "The result of %d re-test has not been read yet."
+msgid_plural "The results of %d re-tests have not been read yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many re-tests.
+#: includes/class-agentrypoint-auto-log.php:373
+#, php-format
+msgid "The result of %d re-test was not read."
+msgid_plural "The results of %d re-tests were not read."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-outside.php:125
+msgid "The address set in AGENTRYPOINT_SITE_URL is not one this plugin will send a request to: it must start with https and hold only a host name. Nothing was sent."
+msgstr ""
+
+#. translators: %s: this site's address.
+#: includes/class-agentrypoint-outside.php:173
+#, php-format
+msgid "These checks visit the store from the internet, so they need it on a public address that starts with https. This site is at %s."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:210
+msgid "AgentryPoint could not be reached from this server. Try again in a moment."
+msgstr ""
+
+#. translators: %d: an HTTP status code, such as 500.
+#: includes/class-agentrypoint-outside.php:228
+#: includes/class-agentrypoint-service.php:142
+#, php-format
+msgid "AgentryPoint answered in a way this plugin does not understand (HTTP %d)."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:287
+msgid "AgentryPoint answered in a way this plugin does not understand. Try again in a moment."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:356
+msgid "This check could not open the page as an ordinary browser either."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:357
+msgid "So it cannot tell how the store answers AI agents. The store may be down, or it may turn away every request from our network, whoever it says it is."
+msgstr ""
+
+#. translators: %d: how many agent names were asked as.
+#: includes/class-agentrypoint-outside.php:365
+#, php-format
+msgid "The %d agent name was let in."
+msgid_plural "All %d agent names were let in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-outside.php:366
+msgid "The page answered each of them as it answered an ordinary browser. That is the door. Whether an agent can then find a product and add it to the basket is a different question, and the free test below answers it."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:374
+#, php-format
+msgid "The %d agent name was not let in."
+msgid_plural "None of the %d agent names was let in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-outside.php:376
+#, php-format
+msgid "%1$d of %2$d agent name was let in."
+msgid_plural "%1$d of %2$d agent names were let in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-outside.php:377
+msgid "An ordinary browser from the same network got the page, so the store answered these names differently. It can mean the store turns the agent away. It can also mean the store checks that a request really comes from the agent’s maker, which ours does not."
+msgstr ""
+
+#. translators: %s: the name of a bot-protection service, such as Cloudflare.
+#: includes/class-agentrypoint-outside.php:397
+#, php-format
+msgid "The page that answered carried the marks of %s."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:399
+msgid "In Cloudflare, the AI crawler and agent access policies decide how AI agents that identify themselves are treated: open Security, then Settings, and filter by bot traffic."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:404
+msgid "robots.txt does not ask this agent to stay out, so the answer came from something else: a firewall, bot protection, or the store’s host."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:407
+msgid "The page was served, but robots.txt asks this agent not to fetch it. An agent that keeps to robots.txt will not come."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:440
+msgid "AgentryPoint answered in a way this plugin does not understand: it gave no id for the test."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:481
+msgid "No free test was started from this site."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:556
+msgid "The check from outside has finished:"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:573
+msgid "A free test of this store is still running. Its progress is below."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:580
+msgid "The free test has started. An AI agent is on its way to the store."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:607
+msgid "That test is not the last one started from this site."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:640
+msgid "The home page"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:641
+msgid "The newest product page"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:642
+msgid "The basket"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:643
+msgid "The checkout"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:648
+msgid "Free checks from outside"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:649
+msgid "The Readiness check looks from this server, so it cannot see a firewall or bot protection in front of the store. These two look from the internet, as an AI agent does. They are the free checks of agentrypoint.com, run from here: no account, no payment."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:654
+msgid "Each sends this store’s address to AgentryPoint, which then visits the store. Free checks are limited per store and per network each day. See “External services” in the plugin’s readme for exactly what is sent."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:659
+msgid "How the store answers AI agents"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:660
+msgid "One page of the store is asked for as ChatGPT, OpenAI’s search crawler, Perplexity and AgentryPoint, and as an ordinary browser to compare. Takes about ten seconds."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:663
+msgid "Page to ask for"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:669
+msgid "Check from outside"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:680
+msgid "Free test: an AI agent tries to shop the store"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:681
+msgid "One AI agent starts on the home page, finds a product that is in stock, adds one to the basket and opens the basket. It stops before the checkout and never pays. You see whether it got there and, if not, where it stopped, why, and what to change. Takes a few minutes."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:687
+msgid "Start the free test"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:687
+msgid "Start another free test"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:715
+msgid "Let in"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:716
+msgid "Challenged"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:717
+msgid "Refused"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:720
+msgid "robots.txt lets it in"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:721
+msgid "robots.txt asks it to stay out"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:722
+msgid "robots.txt has no rule for it"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:723
+msgid "robots.txt could not be read"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:726
+msgid "The store has a robots.txt, read for this page."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:727
+msgid "The store has no robots.txt, so it asks nothing of any agent."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:728
+msgid "The store’s robots.txt could not be read, so what it asks is not known."
+msgstr ""
+
+#. translators: 1: a host and path, such as shop.example.com/cart/, 2: a date and a time.
+#: includes/class-agentrypoint-outside.php:738
+#, php-format
+msgid "Asked for %1$s on %2$s."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:748
+msgid "Asked as"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:749
+#: includes/class-agentrypoint-outside.php:761
+msgid "The store’s answer"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:750
+#: includes/class-agentrypoint-outside.php:778
+msgid "robots.txt"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:756
+msgid "No answer"
+msgstr ""
+
+#. translators: %d: an HTTP status code, such as 403.
+#: includes/class-agentrypoint-outside.php:767
+#, php-format
+msgid "HTTP %d"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:797
+msgid "Waiting to start"
+msgstr ""
+
+#. translators: %d: how many steps the agent has taken so far.
+#: includes/class-agentrypoint-outside.php:801
+#, php-format
+msgid "The agent has taken %d step."
+msgid_plural "The agent has taken %d steps."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-outside.php:803
+msgid "The agent is on its way to the store."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:820
+#: includes/class-agentrypoint-readiness.php:364
+msgid "Passed"
+msgstr ""
+
+#. translators: %d: how many steps the agent took.
+#: includes/class-agentrypoint-outside.php:823
+#, php-format
+msgid "The agent put a product in the basket and opened the basket, in %d step."
+msgid_plural "The agent put a product in the basket and opened the basket, in %d steps."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-outside.php:825
+msgid "Did not get there"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:828
+msgid "Did not finish"
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:829
+msgid "This run did not finish."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:836
+msgid "What to change:"
+msgstr ""
+
+#. translators: 1: an agent's name, 2: a model's name.
+#: includes/class-agentrypoint-outside.php:844
+#, php-format
+msgid "Agent: %1$s, with %2$s."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:844
+#, php-format
+msgid "Agent: %s."
+msgstr ""
+
+#: includes/class-agentrypoint-outside.php:853
+msgid "See every step, with its pictures, on agentrypoint.com"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:331
+msgid "ChatGPT, acting for a person"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:332
+msgid "Claude, acting for a person"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:333
+msgid "Perplexity, acting for a person"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:334
+msgid "ChatGPT search"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:335
+msgid "Claude search"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:336
+msgid "Perplexity search"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:337
+msgid "OpenAI model training"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:338
+msgid "Anthropic model training"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:339
+msgid "Google Gemini training"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:350
+msgid "the home page"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:351
+msgid "a product page"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:352
+msgid "the basket"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:353
+msgid "the checkout"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:365
+msgid "Needs attention"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:366
+msgid "Problem"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:367
+msgid "For information"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:416
+msgid "Agents acting for a shopper"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:417
+msgid "Assistants’ search crawlers"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:418
+msgid "Model training crawlers"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:421
+msgid "When a person asks an assistant to look at a product, the assistant fetches the page under one of these names."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:422
+msgid "An assistant recommends what its search index holds. A store the crawler is kept out of is harder to find."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:423
+msgid "These names decide whether a store’s pages are used to train models. Keeping them out is a choice about that use, and no agent is stopped from shopping by it."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:429
+msgid "WordPress writes robots.txt itself unless a file in the site’s root folder or an SEO plugin does, so make the change where yours is written."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:432
+msgid "This server could not fetch the store’s own /robots.txt, so its rules are not known."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:435
+msgid "The address /robots.txt redirects to another host, which was not followed, so its rules are not known."
+msgstr ""
+
+#. translators: %d: an HTTP status code, such as 503.
+#: includes/class-agentrypoint-readiness.php:445
+#, php-format
+msgid "The address /robots.txt answered with an error (HTTP %d). A crawler that follows the standard then stays out of the whole site until the file answers again."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:448
+msgid "Find what answers /robots.txt with an error: a file in the site’s root folder, an SEO plugin or a rule of the server."
+msgstr ""
+
+#. translators: 1: an HTTP status code, such as 404. 2: a list of agent names.
+#: includes/class-agentrypoint-readiness.php:478
+#, php-format
+msgid "The store has no robots.txt (the address answered HTTP %1$d), so nothing asks %2$s to stay out."
+msgstr ""
+
+#. translators: 1: a list of agent names. 2: a list of pages, such as "the home page, a product page, the basket and the checkout".
+#: includes/class-agentrypoint-readiness.php:514
+#, php-format
+msgid "robots.txt lets %1$s open %2$s."
+msgstr ""
+
+#. translators: %s: a list of agent names.
+#: includes/class-agentrypoint-readiness.php:522
+#, php-format
+msgid "robots.txt has no rule for %s, so nothing asks them to stay out."
+msgstr ""
+
+#. translators: 1: a list of agent names. 2: a list of pages, such as "the basket and the checkout".
+#: includes/class-agentrypoint-readiness.php:534
+#, php-format
+msgid "robots.txt asks %1$s to stay out of %2$s."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:543
+msgid "That is a choice about model training; it does not stop an agent shopping."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:544
+msgid "Whether to let them is a choice about model training; it does not change whether an agent can shop."
+msgstr ""
+
+#. translators: %s: a list of agent names.
+#: includes/class-agentrypoint-readiness.php:559
+#, php-format
+msgid "In robots.txt, add a group that names %s with “Allow: /”. These fetch a page because a person asked for it, and one that keeps to robots.txt tells that person it could not open the page."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:566
+msgid "A search crawler has no need of those pages."
+msgstr ""
+
+#. translators: %s: a list of agent names.
+#: includes/class-agentrypoint-readiness.php:577
+#, php-format
+msgid "In robots.txt, add a group that names %s with “Allow: /”, followed by your rules for private pages such as the basket and the account."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:591
+msgid "Product data on a product page"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:592
+msgid "A price, a currency and a stock state written as data (JSON-LD) can be read exactly. Without it an agent reads them off the page as a person would, and can read them wrong."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:594
+msgid "the newest product"
+msgstr ""
+
+#. translators: %s: a product's name.
+#: includes/class-agentrypoint-readiness.php:596
+#: includes/class-agentrypoint-readiness.php:766
+#, php-format
+msgid "“%s”"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:602
+msgid "Skipped: WooCommerce is not active, so there is no product page to read."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:604
+msgid "Skipped: the store has no published product yet."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:606
+msgid "Not read: the store is in coming-soon mode, so a request for a product page gets the coming-soon page."
+msgstr ""
+
+#. translators: %s: a product's name in quotation marks.
+#: includes/class-agentrypoint-readiness.php:615
+#, php-format
+msgid "This server could not fetch the page of %s, so its data was not read."
+msgstr ""
+
+#. translators: 1: a product's name in quotation marks. 2: an HTTP status code, such as 500.
+#: includes/class-agentrypoint-readiness.php:627
+#, php-format
+msgid "The page of %1$s answered this server with HTTP %2$d, so its data was not read."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:631
+msgid "Open the product page in a private browser window to see what a visitor who is not signed in gets."
+msgstr ""
+
+#. translators: %s: a product's name in quotation marks.
+#: includes/class-agentrypoint-readiness.php:644
+#, php-format
+msgid "The page of %s is longer than the 512 KB that is read, or stops part-way through, and no product data is in the part that was read."
+msgstr ""
+
+#. translators: %s: a product's name in quotation marks.
+#: includes/class-agentrypoint-readiness.php:653
+#, php-format
+msgid "The page of %s has no JSON-LD, so it gives no product, price or stock state as data."
+msgstr ""
+
+#. translators: %s: a product's name in quotation marks.
+#: includes/class-agentrypoint-readiness.php:658
+#, php-format
+msgid "The page of %s describes no product in JSON-LD."
+msgstr ""
+
+#. translators: %s: one or more numbers, such as "1" or "1 and 3".
+#: includes/class-agentrypoint-readiness.php:664
+#, php-format
+msgid "Block %s of its JSON-LD is not valid JSON, so nothing reads it. If the product is described there, that is why none is found."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:669
+msgid "The page does describe a product in microdata, in the markup itself. This check reads JSON-LD only."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:677
+msgid "Add a schema.org Product to each product page as JSON-LD, with its name and an offer holding the price, the currency and the availability. WooCommerce writes this itself, so look first for a theme or a plugin that removes it."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:683
+msgid "a price with its currency"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:686
+msgid "a stock state"
+msgstr ""
+
+#. translators: 1: a product's name in quotation marks. 2: what is missing, such as "a price with its currency and a stock state".
+#: includes/class-agentrypoint-readiness.php:695
+#, php-format
+msgid "The page of %1$s describes its product in JSON-LD, without %2$s."
+msgstr ""
+
+#. translators: %s: what is missing, such as "a price with its currency and a stock state".
+#: includes/class-agentrypoint-readiness.php:701
+#, php-format
+msgid "Add %s to the product’s “offers” in its JSON-LD, on every product page. WooCommerce writes the offer only for a product that has a price, so check the price in the product’s edit screen first."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:710
+msgid "a name"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:713
+msgid "a picture"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:716
+msgid "an identifier (SKU, GTIN or MPN)"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:719
+msgid "a description"
+msgstr ""
+
+#. translators: %s: a product's name in quotation marks.
+#: includes/class-agentrypoint-readiness.php:723
+#, php-format
+msgid "The page of %s gives its product, a price with its currency and a stock state as data."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:727
+msgid "It also gives a picture, an identifier and a description."
+msgstr ""
+
+#. translators: %s: what is missing, such as "a picture and a description".
+#: includes/class-agentrypoint-readiness.php:736
+#, php-format
+msgid "It does not give %s."
+msgstr ""
+
+#. translators: %s: what is missing, such as "a picture and a description".
+#: includes/class-agentrypoint-readiness.php:741
+#, php-format
+msgid "Give the product %s in its edit screen, under Products: WooCommerce writes each into the page’s data when the product has it."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:764
+msgid "a product with no name"
+msgstr ""
+
+#. translators: %s: a product's name in quotation marks, or "a product with no name".
+#: includes/class-agentrypoint-readiness.php:770
+#, php-format
+msgid "Given by %s."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:776
+msgid "The page describes one product in JSON-LD."
+msgstr ""
+
+#. translators: %d: how many products, 2 or more.
+#: includes/class-agentrypoint-readiness.php:779
+#, php-format
+msgid "The page describes %d products in JSON-LD. A product group and each of its variants count, and so do products the page lists beside its own."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:783
+msgid "It gives the product no name, so an agent cannot match it to what the person asked for."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:787
+#: includes/class-agentrypoint-readiness.php:794
+msgid "A product, with its name"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:788
+msgid "A product with no name"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:797
+msgid "None is described in the part of the page that was read."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:798
+msgid "No JSON-LD block on the page describes a product."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:805
+msgid "An amount and the three letters of its currency, which can be read exactly."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:808
+msgid "An amount is given without the three letters of its currency, so what it costs cannot be read exactly."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:809
+msgid "No offer on the page gives an amount together with a currency."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:811
+msgid "With no product described, there is no price to read as data."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:815
+msgid "A price with its currency"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:823
+msgid "Whether it can be bought now, in the offer’s “availability”."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:825
+msgid "No offer on the page gives an “availability”, so it does not say whether the product is in stock."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:827
+msgid "With no product described, there is no stock state to read as data."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:831
+msgid "A stock state"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:842
+msgid "A picture"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:845
+msgid "The address of a picture of the product, which an agent can show the person it is shopping for."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:846
+msgid "The product’s data names no picture, so an agent has none to show the person it is shopping for."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:850
+msgid "An identifier"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:853
+msgid "A SKU, GTIN or MPN, which tells this product apart from others with a similar name."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:854
+msgid "The product’s data gives no SKU, GTIN or MPN, so an agent has only the name to tell it apart from similar products."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:858
+msgid "A description"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:861
+msgid "What the product is, in words an agent can read without working out the page’s layout."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:862
+msgid "The product’s data has no description, so an agent has to find one in the page itself."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:875
+msgid "Missing"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:876
+msgid "Not known"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:877
+msgid "Nothing to read"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:889
+msgid "Skipped: WooCommerce is not active."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:901
+msgid "WooCommerce Store API"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:902
+msgid "WooCommerce’s own interface for listing products and filling a basket. An agent that drives the store’s pages does not need it."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:907
+msgid "The address /wp-json/wc/store/v1/products answered this server with JSON."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:909
+msgid "This server could not fetch /wp-json/wc/store/v1/products, so it is not known whether it answers."
+msgstr ""
+
+#. translators: %d: an HTTP status code, such as 404.
+#: includes/class-agentrypoint-readiness.php:918
+#, php-format
+msgid "The address /wp-json/wc/store/v1/products did not answer this server with JSON (HTTP %d)."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:924
+msgid "Sitemap"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:925
+msgid "A sitemap lists the store’s pages, so a crawler does not have to find them link by link. It is looked for in robots.txt and at /wp-sitemap.xml."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:928
+msgid "A sitemap is named in robots.txt."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:930
+msgid "robots.txt names no sitemap, and there is one at /wp-sitemap.xml."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:932
+msgid "robots.txt names no sitemap, and this server could not fetch /wp-sitemap.xml to see whether one is there."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:939
+msgid "No sitemap was found: robots.txt names none and there is none at /wp-sitemap.xml."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:940
+msgid "Publish a sitemap that lists the product and category pages, and name it in robots.txt with a “Sitemap:” line. WordPress publishes one itself unless search engines are discouraged or a plugin has switched it off."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:951
+#: includes/class-agentrypoint-readiness.php:959
+msgid "Search engine visibility"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:952
+#: includes/class-agentrypoint-readiness.php:960
+msgid "A site that asks search engines not to index it asks the same of the crawlers assistants search with."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:953
+msgid "WordPress is set to discourage search engines from indexing this site."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:954
+msgid "Untick “Discourage search engines from indexing this site” in Settings, under Reading."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:961
+msgid "WordPress is not asking search engines to stay away from this site."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:964
+msgid "Coming-soon mode"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:965
+msgid "While a store is in coming-soon mode, a visitor who is not signed in gets a holding page in place of the store."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:974
+msgid "WooCommerce’s coming-soon mode is on, so an agent gets the coming-soon page."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:975
+msgid "Set the store to Live in WooCommerce, under Settings, in Site visibility."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:978
+msgid "WooCommerce’s coming-soon mode is off: the store is live."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:981
+msgid "Guest checkout"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:982
+msgid "An agent shopping for a person usually has no account on the store."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:991
+msgid "Guest checkout is off, so an agent with no account cannot finish an order."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:992
+msgid "Allow orders without an account in WooCommerce, under Settings, in Accounts & Privacy."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:995
+msgid "A customer can place an order without an account."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:998
+msgid "HTTPS"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:999
+msgid "Over https, what a shopper or an agent sends to the store is encrypted on the way."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1006
+msgid "The store’s address starts with http, so what is sent to its checkout is not encrypted."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1007
+msgid "Ask your host for a certificate, then change both addresses to https in Settings, under General."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1009
+msgid "The store’s address starts with https."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1014
+msgid "Getting in"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1015
+msgid "What the store’s robots.txt says to the AI agents that fetch pages."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1020
+msgid "Reading the store"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1021
+msgid "What an agent can read as data, without working out the page."
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1026
+msgid "Store settings"
+msgstr ""
+
+#: includes/class-agentrypoint-readiness.php:1027
+msgid "Settings of WordPress and WooCommerce that decide whether an agent can reach the store and finish an order."
+msgstr ""
+
+#. translators: 1: how many checks passed. 2: how many checks were counted.
+#: includes/class-agentrypoint-readiness.php:1069
+#, php-format
+msgid "%1$d of %2$d check passed"
+msgid_plural "%1$d of %2$d checks passed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-service.php:38
+msgid "The service address set in AGENTRYPOINT_APP_URL is not one this plugin will send a key to: it must start with https and hold only a host name. Nothing was sent."
+msgstr ""
+
+#: includes/class-agentrypoint-service.php:118
+msgid "AgentryPoint could not be reached from this server. Nothing was changed; try again in a moment."
+msgstr ""
+
+#: includes/class-agentrypoint-service.php:213
+msgid "AgentryPoint answered in a way this plugin does not understand: it gave no id for the check."
+msgstr ""
+
+#: includes/class-agentrypoint-tests.php:339
+msgid "Choose a journey first."
+msgstr ""
+
+#: includes/class-agentrypoint-widget.php:34
+msgid "AgentryPoint: AI agent readiness"
+msgstr ""
+
+#: includes/class-agentrypoint-widget.php:49
+msgid "The store has not been checked yet."
+msgstr ""
+
+#. translators: %s: a date and a time.
+#: includes/class-agentrypoint-widget.php:56
+#, php-format
+msgid "Checked on %s."
+msgstr ""
+
+#: includes/class-agentrypoint-widget.php:62
+msgid "See the findings"
+msgstr ""
+
+#: includes/class-agentrypoint-widget.php:65
+msgid "Last agent test"
+msgstr ""
+
+#: includes/class-agentrypoint-widget.php:67
+msgid "No check has been started from this site."
+msgstr ""
+
+#. translators: %d: how many times.
+#: includes/class-agentrypoint-widget.php:86
+#, php-format
+msgid "Re-tested after updates %d time so far this month."
+msgid_plural "Re-tested after updates %d times so far this month."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-agentrypoint-widget.php:93
+msgid "Set up agent tests"
+msgstr ""
+
+#: includes/class-agentrypoint-widget.php:93
+msgid "Open agent tests"
+msgstr ""

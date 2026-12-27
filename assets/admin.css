@@ -1,0 +1,669 @@
+/*
+ * AgentryPoint admin screen and dashboard widget.
+ * WordPress admin's own type, spacing and buttons; the product's colours only for the heading
+ * count, the status marks, the step numbers, the active tab's mark and the first card's top edge.
+ *
+ * The colours are the website's: Midnight Ink, the coral of its marks, and its three status colours
+ * (teal for passed, amber for a warning, crimson for a problem, so a problem is never the brand's
+ * coral). Each status colour is 4.5:1 or more on white and on WordPress admin's two greys.
+ */
+
+.agentrypoint,
+.agentrypoint-widget {
+	--ap-deep: #222b35;
+	--ap-coral: #db5b52;
+	--ap-pass: #0f6a6f;
+	--ap-amber: #855200;
+	--ap-red: #a3123a;
+	--ap-muted: #50575e;
+	--ap-line: #c3c4c7;
+	--ap-soft: #f6f7f7;
+}
+
+.agentrypoint {
+	max-width: 980px;
+}
+
+.agentrypoint-title {
+	color: var(--ap-deep);
+}
+
+.agentrypoint-lede {
+	margin: 4px 0 12px;
+	max-width: 70ch;
+	color: var(--ap-muted);
+	font-size: 14px;
+}
+
+/* Tabs: WordPress's own, with a coral mark on the one that is open. */
+.agentrypoint-tabs {
+	margin-bottom: 0;
+}
+
+.agentrypoint-tabs .nav-tab-active,
+.agentrypoint-tabs .nav-tab-active:hover,
+.agentrypoint-tabs .nav-tab-active:focus {
+	box-shadow: inset 0 3px 0 var(--ap-coral);
+	color: var(--ap-deep);
+}
+
+.agentrypoint a:focus-visible,
+.agentrypoint button:focus-visible,
+.agentrypoint input:focus-visible,
+.agentrypoint select:focus-visible,
+.agentrypoint textarea:focus-visible,
+.agentrypoint-widget a:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 2px;
+}
+
+.agentrypoint-notice {
+	margin: 16px 0 0;
+}
+
+/* Cards. */
+.agentrypoint-card {
+	margin-top: 16px;
+	padding: 20px 24px 24px;
+	background: #fff;
+	border: 1px solid var(--ap-line);
+	border-radius: 4px;
+}
+
+.agentrypoint-card--lead {
+	border-top: 3px solid var(--ap-coral);
+}
+
+.agentrypoint-card--plans {
+	background: var(--ap-soft);
+}
+
+.agentrypoint-card__head h2 {
+	margin: 0;
+	color: var(--ap-deep);
+	font-size: 18px;
+	line-height: 1.3;
+}
+
+.agentrypoint-card__about {
+	margin: 4px 0 0;
+	max-width: 75ch;
+	color: var(--ap-muted);
+	font-size: 13px;
+}
+
+.agentrypoint-muted {
+	color: var(--ap-muted);
+}
+
+.agentrypoint-subheading {
+	margin: 20px 0 6px;
+	font-size: 14px;
+}
+
+.agentrypoint code,
+.agentrypoint-code {
+	overflow-wrap: anywhere;
+}
+
+/* A status: an icon and a word, never a colour alone. */
+.agentrypoint-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-weight: 600;
+	white-space: nowrap;
+	color: var(--ap-muted);
+}
+
+.agentrypoint-badge .dashicons {
+	flex: none;
+}
+
+.agentrypoint-badge--pass {
+	color: var(--ap-pass);
+}
+
+.agentrypoint-badge--attention {
+	color: var(--ap-amber);
+}
+
+.agentrypoint-badge--problem {
+	color: var(--ap-red);
+}
+
+/* The headline count and the main action. */
+.agentrypoint-summary {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px 24px;
+	margin-top: 16px;
+}
+
+.agentrypoint-count {
+	margin: 0;
+	color: var(--ap-deep);
+	font-size: 26px;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+.agentrypoint-count--small {
+	font-size: 18px;
+}
+
+.agentrypoint-summary__count .agentrypoint-muted {
+	margin: 4px 0 0;
+}
+
+.agentrypoint-aside {
+	margin-top: 20px;
+	padding: 12px 16px;
+	background: var(--ap-soft);
+	border-left: 3px solid var(--ap-line);
+}
+
+.agentrypoint-aside p {
+	margin: 0 0 6px;
+	max-width: 80ch;
+}
+
+.agentrypoint-aside ul {
+	margin: 0 0 6px 18px;
+	list-style: disc;
+}
+
+/* Findings. */
+.agentrypoint-findings {
+	margin: 12px 0 0;
+}
+
+.agentrypoint-finding {
+	margin: 0;
+	padding: 14px 0;
+	border-top: 1px solid #dcdcde;
+}
+
+.agentrypoint-finding__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px 16px;
+}
+
+.agentrypoint-finding__head h3 {
+	margin: 0;
+	font-size: 14px;
+}
+
+.agentrypoint-finding__why {
+	margin: 2px 0 8px;
+	max-width: 80ch;
+	color: var(--ap-muted);
+}
+
+.agentrypoint-finding__line {
+	margin: 4px 0;
+	max-width: 85ch;
+}
+
+.agentrypoint-label {
+	display: inline-block;
+	min-width: 76px;
+	font-weight: 600;
+}
+
+/* The parts of the product data. */
+.agentrypoint-parts {
+	margin: 10px 0 0;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.agentrypoint-part {
+	display: grid;
+	grid-template-columns: 190px 110px 1fr;
+	gap: 2px 12px;
+	align-items: baseline;
+	margin: 0;
+	padding: 8px 12px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.agentrypoint-part:first-child {
+	border-top: 0;
+}
+
+.agentrypoint-part__title {
+	font-weight: 600;
+}
+
+.agentrypoint-part__value {
+	grid-column: 3;
+	justify-self: start;
+}
+
+.agentrypoint-part__sentence {
+	grid-column: 3;
+	color: var(--ap-muted);
+}
+
+/* robots.txt, agent by agent. */
+.agentrypoint-table-wrap {
+	margin-top: 8px;
+	padding-top: 4px;
+	border-top: 1px solid #dcdcde;
+}
+
+.agentrypoint-table {
+	width: 100%;
+	margin-top: 8px;
+	border-collapse: collapse;
+}
+
+.agentrypoint-table th,
+.agentrypoint-table td {
+	padding: 8px 10px;
+	border-top: 1px solid #f0f0f1;
+	text-align: left;
+	vertical-align: top;
+}
+
+.agentrypoint-table thead th {
+	border-top: 0;
+	border-bottom: 1px solid var(--ap-line);
+	font-weight: 600;
+}
+
+.agentrypoint-table tbody th {
+	font-weight: 400;
+}
+
+.agentrypoint-token {
+	display: block;
+	font-weight: 600;
+}
+
+/* The numbered steps of Agent tests. */
+.agentrypoint-steps {
+	margin: 16px 0 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: agentrypoint-step;
+}
+
+.agentrypoint-step {
+	position: relative;
+	margin: 0;
+	padding: 16px 0 16px 44px;
+	border-top: 1px solid #dcdcde;
+	counter-increment: agentrypoint-step;
+}
+
+.agentrypoint-step::before {
+	content: counter(agentrypoint-step);
+	position: absolute;
+	top: 14px;
+	left: 0;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: var(--ap-deep);
+	color: #fff;
+	font-weight: 600;
+	line-height: 28px;
+	text-align: center;
+}
+
+.agentrypoint-step__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px 16px;
+}
+
+.agentrypoint-step__head h3 {
+	margin: 0;
+	font-size: 14px;
+}
+
+.agentrypoint-step p {
+	margin: 6px 0;
+	max-width: 80ch;
+}
+
+.agentrypoint-note {
+	display: flex;
+	gap: 6px;
+	align-items: flex-start;
+	padding: 8px 12px;
+	background: var(--ap-soft);
+	border-left: 3px solid var(--ap-amber);
+}
+
+.agentrypoint-note .dashicons {
+	flex: none;
+	color: var(--ap-amber);
+}
+
+/* Forms. */
+.agentrypoint-form {
+	margin: 8px 0 0;
+}
+
+.agentrypoint-form--row,
+.agentrypoint-form--inline {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 10px;
+}
+
+.agentrypoint-form--row label {
+	font-weight: 600;
+}
+
+.agentrypoint-form--row select {
+	max-width: 100%;
+}
+
+.agentrypoint-form__help {
+	flex-basis: 100%;
+}
+
+.agentrypoint-switch {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+}
+
+.agentrypoint-switch input {
+	margin-top: 2px;
+}
+
+.agentrypoint-switch label {
+	font-weight: 600;
+}
+
+/* A check. */
+.agentrypoint-check-box {
+	margin-top: 12px;
+}
+
+.agentrypoint-check__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px 16px;
+}
+
+.agentrypoint-check__name {
+	margin: 0;
+	font-size: 14px;
+}
+
+.agentrypoint-check .agentrypoint-count {
+	margin-top: 8px;
+}
+
+.agentrypoint-agents,
+.agentrypoint-failed,
+.agentrypoint-earlier {
+	margin: 0;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.agentrypoint-agents li,
+.agentrypoint-failed li,
+.agentrypoint-earlier li {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px 16px;
+	justify-content: space-between;
+	margin: 0;
+	padding: 8px 12px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.agentrypoint-agents li:first-child,
+.agentrypoint-failed li:first-child,
+.agentrypoint-earlier li:first-child {
+	border-top: 0;
+}
+
+.agentrypoint-agents__count {
+	font-weight: 600;
+}
+
+.agentrypoint-agents__count .agentrypoint-muted {
+	font-weight: 400;
+}
+
+.agentrypoint-failed li {
+	justify-content: flex-start;
+}
+
+.agentrypoint-failed__reason {
+	flex-basis: 100%;
+}
+
+.agentrypoint-earlier {
+	margin-top: 12px;
+}
+
+.agentrypoint-earlier__what {
+	flex: 1 1 320px;
+}
+
+.agentrypoint-check__link {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 12px;
+	align-items: center;
+	margin: 16px 0 0;
+}
+
+/* The monthly count of re-tests after updates, and the lines to copy into a report. */
+.agentrypoint-report {
+	margin-top: 20px;
+	padding-top: 4px;
+	border-top: 1px solid #dcdcde;
+}
+
+.agentrypoint-report p {
+	max-width: 80ch;
+}
+
+.agentrypoint-report__line {
+	margin-top: 12px;
+}
+
+.agentrypoint-report__line label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.agentrypoint-report__text {
+	display: block;
+	width: 100%;
+	max-width: 80ch;
+	margin: 0 0 6px;
+	resize: vertical;
+}
+
+/* WordPress gives every button a display of its own, which would show a hidden one. */
+.agentrypoint .agentrypoint-copy[hidden] {
+	display: none;
+}
+
+/* Plans. */
+.agentrypoint-plans {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 32px;
+	margin: 12px 0;
+}
+
+.agentrypoint-plans div {
+	min-width: 140px;
+}
+
+.agentrypoint-plans dt {
+	color: var(--ap-deep);
+	font-weight: 600;
+}
+
+.agentrypoint-plans dd {
+	margin: 0;
+}
+
+/* The dashboard widget. */
+.agentrypoint-widget__row {
+	padding: 4px 0 8px;
+}
+
+.agentrypoint-widget__row + .agentrypoint-widget__row {
+	border-top: 1px solid #f0f0f1;
+	padding-top: 12px;
+}
+
+.agentrypoint-widget h3 {
+	margin: 0 0 4px;
+	font-weight: 600;
+}
+
+.agentrypoint-widget p {
+	margin: 2px 0;
+}
+
+.agentrypoint-widget .agentrypoint-count {
+	color: var(--ap-deep);
+	font-size: 18px;
+	font-weight: 600;
+}
+
+/* WordPress admin's narrow layout. */
+@media screen and (max-width: 782px) {
+	.agentrypoint-card {
+		padding: 16px;
+	}
+
+	.agentrypoint-count {
+		font-size: 22px;
+	}
+
+	.agentrypoint-summary .button-hero {
+		width: 100%;
+	}
+
+	.agentrypoint-summary .agentrypoint-form {
+		flex: 1 1 100%;
+	}
+
+	.agentrypoint-label {
+		display: block;
+	}
+
+	.agentrypoint-part {
+		grid-template-columns: 1fr;
+	}
+
+	.agentrypoint-part__value,
+	.agentrypoint-part__sentence {
+		grid-column: 1;
+	}
+
+	/* The table becomes one block for each agent, each cell with its column's name. */
+	.agentrypoint-table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+	}
+
+	.agentrypoint-table,
+	.agentrypoint-table tbody,
+	.agentrypoint-table tr,
+	.agentrypoint-table th,
+	.agentrypoint-table td {
+		display: block;
+	}
+
+	.agentrypoint-table tr {
+		padding: 10px 0;
+		border-top: 1px solid #dcdcde;
+	}
+
+	.agentrypoint-table th,
+	.agentrypoint-table td {
+		padding: 3px 0;
+		border-top: 0;
+	}
+
+	.agentrypoint-table td {
+		display: flex;
+		justify-content: space-between;
+		gap: 12px;
+	}
+
+	.agentrypoint-table td::before {
+		content: attr(data-label);
+		color: var(--ap-muted);
+	}
+
+	.agentrypoint-step {
+		padding-left: 0;
+		padding-top: 52px;
+	}
+
+	.agentrypoint-form--row input[type="text"],
+	.agentrypoint-form--row input[type="password"],
+	.agentrypoint-form--row select {
+		width: 100%;
+		max-width: 100%;
+	}
+
+	.agentrypoint-form--row label {
+		flex-basis: 100%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.agentrypoint * {
+		transition: none !important;
+	}
+}
+
+/* The "From outside" tab. */
+.agentrypoint-inline-form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.agentrypoint-result {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+}
+
+.agentrypoint-result .agentrypoint-count {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	font-size: 18px;
+}
+
+.agentrypoint-result .agentrypoint-table td p {
+	margin: 6px 0 0;
+}
